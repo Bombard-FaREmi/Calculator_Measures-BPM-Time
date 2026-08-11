@@ -1,2 +1,2 @@
-# Calculator_Measures-BPM-Time
+# Calculator = Measures-BPM-Time
 Позволяет определять количество тактов в музыкальной композиции в зависимости от BPM и времени.
